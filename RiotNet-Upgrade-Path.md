@@ -81,6 +81,10 @@ These are changes to class names and property names of the data models.
 - `TeamMemberInfo` -> removed: no replacement. Teams are no longer a thing.
 - `TeamStatDetail` -> removed: no replacement. Teams are no longer a thing.
 
+# Database changes
+
+If you were storing the `RiotNet` models in your database, unfortunately your DB upgrade will be a manual process. If you create an open source tool to do the upgrade, please share so I can link to it here!
+
 # Upgrading From v1/v2
 
 If you're upgrading from v1/v2, all of the synchronous API calls have been removed. If your code must be synchronous, you can use the `Task.Result` property to make the asynchronous calls become synchronous, e.g. `riotClient.GetSummonerBySummonerNameAsync(name).Result`. However, it is strongly recommended to write asynchronous code using `async`/`await` or `Task.ContinueWith()`.

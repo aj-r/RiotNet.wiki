@@ -14,4 +14,4 @@ RiotNet supports all routes of the Riot API. They are implemented as functions o
 
 # RiotNet v3-v4 Upgrade
 
-RiotNet v4 introduced a number of breaking changes in order to communicate with Riot's v3 API. List of those changes coming soon...
+RiotNet v4 introduced a number of breaking changes in order to communicate with Riot's v3 API. See [[RiotNet Upgrade Path|RiotNet-Upgrade-Path]] for more details.

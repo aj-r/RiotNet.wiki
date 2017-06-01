@@ -10,7 +10,7 @@ You can also find full reference of each method and class [here](http://aj-r.git
 
 # API Route Mapping
 
-RiotNet supports all routes of the Riot API. They are implemented as functions on the `IRiotClient` interface.
+RiotNet supports [[all routes of the Riot API|API-Route-Mapping]]. They are implemented as functions on the `IRiotClient` interface.
 
 # RiotNet v3-v4 Upgrade
 

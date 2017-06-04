@@ -7,6 +7,7 @@ If you're upgrading from RiotNet v3 or earlier to v4, you will likely run into s
 - Since `platformId` is now treated as more of a default, it is the second parameter in all `RiotClient` constructors (whereas `region` used to be the first parameter).
   -  Note: the `new RiotClient(Region)` constructor is now gone, since `platformId` is always the second parameter. IF you used that constructor, you should now use `RiotClient.ForPlatform(platformId)` instead.
 - The majority of enums have been converted to strings with constants, for the same reason as `PlatformId`. The constants are all static classes with the same names as the old enums.
+- `DefaultPlatformId` is now initially `null` (the old default region was NA). Now you must explicitly specify a platformId.
 
 # Method Changes
 
@@ -77,6 +78,10 @@ These are changes to class names and property names of the data models.
 - `Region` -> `string` (use `PlatformId` constants)
 - `Roster` -> removed: no replacement. Teams are no longer a thing.
 - `Shard` -> `ShardStatus`
+- `StaticItemList`
+  - `Basic` -> removed: this property is no longer part of the API. You don't need it anyways - the `StaticItem` properties have default values equal to the old Basic values.
+- `StaticRuneList`
+  - `Basic` -> removed: this property is no longer part of the API. You don't need it anyways - the `StaticRune` properties have default values equal to the old Basic values.
 - `Team` -> removed: no replacement. Teams are no longer a thing.
 - `TeamMemberInfo` -> removed: no replacement. Teams are no longer a thing.
 - `TeamStatDetail` -> removed: no replacement. Teams are no longer a thing.
